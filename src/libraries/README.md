@@ -1,20 +1,20 @@
 The following libraries are required:
-numpy
-pandas
-matplotlib
-seaborn
-scikit-learn
-jupyter
-shap
-pickle
-sklearn.model_selection import train_test_split, StratifiedKFold, GridSearchCV, cross_val_predict, cross_val_score
-sklearn.preprocessing import StandardScaler, OneHotEncoder
-sklearn.impute import SimpleImputer
-sklearn.compose import ColumnTransformer
-sklearn.pipeline import Pipeline
-sklearn.feature_selection import SelectFromModel
-sklearn.decomposition import PCA
-sklearn.linear_model import LogisticRegression
+numpy, 
+pandas, 
+matplotlib, 
+seaborn, 
+scikit-learn, 
+jupyter, 
+shap, 
+pickle, 
+sklearn.model_selection import train_test_split, StratifiedKFold, GridSearchCV, cross_val_predict, cross_val_score, 
+sklearn.preprocessing import StandardScaler, OneHotEncoder, 
+sklearn.impute import SimpleImputer, 
+sklearn.compose import ColumnTransformer, 
+sklearn.pipeline import Pipeline, 
+sklearn.feature_selection import SelectFromModel, 
+sklearn.decomposition import PCA, 
+sklearn.linear_model import LogisticRegression, 
 sklearn.tree import DecisionTreeClassifier
 sklearn.ensemble import RandomForestClassifier
 sklearn.svm import SVC
